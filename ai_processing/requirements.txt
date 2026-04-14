@@ -1,0 +1,5 @@
+flask
+textblob
+wordcloud
+nltk
+sumy

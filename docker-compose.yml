@@ -1,0 +1,15 @@
+version: "3"
+
+services:
+
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    depends_on:
+      - python-service
+
+  python-service:
+    build: ./ai_processing
+    ports:
+      - "5001:5001"
